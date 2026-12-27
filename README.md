@@ -1,7 +1,4 @@
 
-
-
-
 <div align="center">
 
 
@@ -72,6 +69,7 @@ $\small\color{#5BC2E7}{\textsf{overall I am a very big music head tho !! i enjoy
 
 
 
+<img width="320" height="180" alt="tumblr_11a04fd01d3fbba85c8dfa52229d7c6f_0a5fa0c1_400" src="https://github.com/user-attachments/assets/6156bb97-c3aa-407d-b29b-01e3eaffb29d" />
 
 
 
