@@ -39,6 +39,8 @@ $\small\color{#5BC2E7}{\textsf{my name is, will, tom, or the doctor! I don't min
 
 
 
+<img width="400" height="189" alt="tumblr_feeb12a5342959fe6906599662672d59_b544e4ec_400" src="https://github.com/user-attachments/assets/71eff87f-9f84-47e3-83ef-0fe2bd7b798b" />
+
 
 
 
