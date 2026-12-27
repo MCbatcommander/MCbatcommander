@@ -55,12 +55,12 @@ $\small\color{#5BC2E7}{\textsf{The pronouns are he, and or him only please !!}}$
 
 
 
+$\small\color{#5BC2E7}{\textsf{If you can't tell by how this profile is themed,}}$
 
 
 
 
-
-
+$\small\color{#5BC2E7}{\textsf{I REALLY like The Aquabats! at the moment !!!}}$
 
 
 
