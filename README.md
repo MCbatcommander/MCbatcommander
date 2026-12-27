@@ -71,4 +71,38 @@ $\small\color{#5BC2E7}{\textsf{overall I am a very big music head tho !! i enjoy
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31u3th3k6b5pygkyggj6fxrwo344&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false)](https://github.com/kittinan/spotify-github-profile)
+
+
+
 </div>
