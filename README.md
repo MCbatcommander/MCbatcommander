@@ -35,6 +35,9 @@ $\small\color{#5BC2E7}{\textsf{my name is, will, tom, or the doctor! I don't min
 
 
 
+$\small\color{#5BC2E7}{\textsf{The pronouns are he, and or him only ^_^}}$
+
+
 
 
 
