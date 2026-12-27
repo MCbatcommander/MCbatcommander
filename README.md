@@ -27,6 +27,7 @@ $\small\color{#5BC2E7}{\textsf{hey there !}}$
 
 
 
+$\small\color{#5BC2E7}{\textsf{welcome from whatevr part of the internet you find me from,}}$
 
 
 
