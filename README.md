@@ -87,7 +87,7 @@ $\small\color{#5BC2E7}{\textsf{do try to be patient with me at times, not always
 
 
 
-$\small\color{#5BC2E7}{\textsf{if you treat me like a child for telling you to be patient with me, i will be heavily pissed of at you.}}$
+$\small\color{#5BC2E7}{\textsf{if you treat me like a child for telling you to be patient with me, i will be heavily pissed off with you.}}$
 
 
 
