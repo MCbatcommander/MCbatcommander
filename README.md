@@ -75,24 +75,27 @@ $\small\color{#5BC2E7}{\textsf{overall I am a very big music head tho !! i enjoy
 
 
 
+<img width="732" height="48" alt="tumblr_44306186e90dfa639313957ecab63c98_11aa1849_1280" src="https://github.com/user-attachments/assets/c77dfdc4-0a65-4822-b9c6-394c30861635" />
 
 
 
+$\small\color{#5BC2E7}{\textsf{my mind is so very complicated, and theres a lot of things bouncing around in there,}}$
 
 
 
+$\small\color{#5BC2E7}{\textsf{do try to be patient with me at times, not always but sometimes.}}$
 
 
 
+$\small\color{#5BC2E7}{\textsf{if you treat me like a child for telling you to be patient with me, i will be heavily pissed of at you.}}$
 
 
 
+$\small\color{#5BC2E7}{\textsf{also, I do not know how to accept things, nor do i know how to tell people to stop if they are making me uncomfortable.}}$
 
 
 
-
-
-
+$\small\color{#5BC2E7}{\textsf{that being the case for me, do NOT make passes at me, I most likely won't recognize them either way.}}$
 
 
 
