@@ -9,7 +9,7 @@
 
 
 
-<img width="475" height="480" alt="tumblr_48f88d00c79595a63a38e0bf5a5a736c_cdc271d2_500" src="https://github.com/user-attachments/assets/75f54970-8e1d-438f-ada5-9a7393d8c7e0" />
+<img width="375" height="380" alt="tumblr_48f88d00c79595a63a38e0bf5a5a736c_cdc271d2_500" src="https://github.com/user-attachments/assets/75f54970-8e1d-438f-ada5-9a7393d8c7e0" />
 
 
 
