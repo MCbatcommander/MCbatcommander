@@ -67,7 +67,7 @@ $\small\color{#5BC2E7}{\textsf{I REALLY like The Aquabats! at the moment !!!}}$
 $\small\color{#5BC2E7}{\textsf{but i also hav verrryyy many more interests, ESPECIALLYYY classic doctor who !!!}}$
 
 
-
+$\small\color{#5BC2E7}{\textsf{overall I am a very big music head tho !! i enjoy most if not all music genres !}}$
 
 
 
