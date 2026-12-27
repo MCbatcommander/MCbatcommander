@@ -49,6 +49,7 @@ $\small\color{#5BC2E7}{\textsf{The pronouns are he, and or him only please !!}}$
 
 
 
+<img width="758" height="48" alt="tumblr_5831acac19010a8a334388ad90c80773_bcc865b3_1280" src="https://github.com/user-attachments/assets/89d1e8e0-01af-4e77-a98c-abcf1f6bfead" />
 
 
 
