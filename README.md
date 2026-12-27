@@ -30,12 +30,12 @@ $\small\color{#5BC2E7}{\textsf{hey there !}}$
 
 
 
-$\small\color{#5BC2E7}{\textsf{my name is, will, tom, or the doctor! I don't mind jimmy sometimes too!}}$
+$\small\color{#5BC2E7}{\textsf{my name is, will, tom, or the doctor! I don't mind jimmy sometimes too !}}$
 
 
 
 
-$\small\color{#5BC2E7}{\textsf{The pronouns are he, and or him only ^_^}}$
+$\small\color{#5BC2E7}{\textsf{The pronouns are he, and or him only please !!}}$
 
 
 
